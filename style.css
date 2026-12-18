@@ -16,3 +16,8 @@
 .teaser-player{background:#09090b;border:1px solid var(--line);box-shadow:0 18px 45px #0008}
 .teaser-player video{aspect-ratio:9/16;display:block;object-fit:cover;width:100%}
 @media (max-width:700px){.resource-placeholders{grid-template-columns:1fr}.teaser{gap:2.5rem;grid-template-columns:1fr}.teaser-player{margin:auto;max-width:240px;order:-1}}
+
+.why{border-top:1px solid var(--line)}.why h2 em{color:var(--gold);font-style:italic}
+.why-film{aspect-ratio:16/9;background:var(--ink);border:1px solid var(--line);display:block;width:100%}
+.why-copy{margin:3rem auto 0;max-width:640px}.why-copy p{font-size:1.2rem;margin:0 0 1.4rem}
+.why-copy .why-sign{color:var(--gold);font-style:italic;margin:2rem 0 0}
