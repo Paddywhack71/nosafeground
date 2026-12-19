@@ -3,164 +3,129 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>No Safe Ground — conversations without a script</title>
-  <meta name="description" content="No Safe Ground is a long-form conversation series with Pól Ó Géibheannaigh: Ireland, Palestine, and the people who refuse to look away.">
-  <meta name="theme-color" content="#101014">
+  <meta name="description" content="No Safe Ground — a permanent audiovisual archive by POG Productions.">
+  <title>No Safe Ground — A POG Productions Archive</title>
+  <meta name="theme-color" content="#100d12">
   <meta property="og:title" content="No Safe Ground">
-  <meta property="og:description" content="Long-form conversations without a script.">
+  <meta property="og:description" content="A permanent audiovisual archive for testimony, political memory, and the record that remains.">
   <meta property="og:type" content="website">
-  <link rel="stylesheet" href="style.css">
+  <meta property="og:url" content="https://nosafeground.co.uk/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#100d12;--plum:#1a101a;--plum-2:#251425;--gold:#c6a35f;--gold-light:#e0c681;--paper:#f2eee7;--muted:#bbb0ab;--line:rgba(198,163,95,.48);--panel:rgba(255,255,255,.045)}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(circle at 80% 5%,#321b30 0,transparent 27rem),linear-gradient(145deg,var(--ink),var(--plum));color:var(--paper);font-family:"EB Garamond",Georgia,serif;font-size:19px;line-height:1.55} a{color:var(--gold-light);text-decoration-color:rgba(224,198,129,.5);text-underline-offset:4px} a:hover,a:focus-visible{color:#fff;text-decoration-color:#fff} a:focus-visible{outline:2px solid var(--gold-light);outline-offset:4px}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.eyebrow,.mono{font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-light)}header{border-bottom:1px solid var(--line);padding:18px 0;position:sticky;top:0;z-index:10;background:rgba(16,13,18,.93);backdrop-filter:blur(12px)}.mast{display:flex;align-items:center;justify-content:space-between;gap:20px}.wordmark{font-family:Cinzel,serif;letter-spacing:.13em;text-transform:uppercase;font-size:.95rem;color:var(--gold-light);text-decoration:none}.mast nav{display:flex;gap:18px}.mast nav a{font-family:"IBM Plex Mono",monospace;font-size:.63rem;letter-spacing:.11em;text-transform:uppercase;text-decoration:none;color:var(--paper)}.hero{padding:105px 0 74px;min-height:74vh;display:grid;align-content:end}.rule{height:1px;background:linear-gradient(90deg,var(--gold),transparent);width:min(100%,720px);margin:23px 0}.hero h1{margin:0;color:var(--gold-light);font-family:Cinzel,serif;font-size:clamp(2.7rem,8.5vw,7.2rem);line-height:.95;letter-spacing:.045em;text-transform:uppercase;font-weight:600}.hero .lead{font-size:clamp(1.38rem,2.8vw,2.1rem);line-height:1.22;max-width:680px;margin:28px 0 0}.hero .small{max-width:560px;color:var(--muted);margin-top:18px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:31px}.button{display:inline-flex;align-items:center;gap:10px;padding:12px 17px;border:1px solid var(--gold);font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--paper);transition:.2s}.button:hover{background:var(--gold);color:var(--ink)}.button.secondary{border-color:rgba(242,238,231,.35);color:var(--paper)}section{padding:78px 0;border-top:1px solid var(--line)}h2{font-family:Cinzel,serif;text-transform:uppercase;font-size:clamp(1.55rem,3.5vw,2.85rem);letter-spacing:.07em;line-height:1.12;color:var(--gold-light);font-weight:600;margin:0 0 20px}.statement{background:linear-gradient(120deg,rgba(198,163,95,.11),transparent 55%);padding:58px 0}.statement-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center}.video-placeholder{min-height:310px;border:1px solid var(--line);background:linear-gradient(160deg,rgba(198,163,95,.13),rgba(0,0,0,.2)),#171217;display:grid;place-items:center;text-align:center;padding:30px}.play{height:70px;width:70px;border:1px solid var(--gold-light);border-radius:50%;display:grid;place-items:center;color:var(--gold-light);font-family:"IBM Plex Mono",monospace;font-size:.7rem;margin:auto auto 18px}.video-placeholder p{margin:0;color:var(--muted);font-size:1rem}.dedication{text-align:center;padding:100px 0}.dedication blockquote{border:0;margin:20px auto 0;max-width:770px;font-size:clamp(1.75rem,4vw,3.45rem);line-height:1.12}.dedication em{color:var(--gold-light)}.episode-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:start}.archive-card{border:1px solid var(--line);padding:27px;background:var(--panel)}.archive-card h3{font-family:Cinzel,serif;letter-spacing:.07em;text-transform:uppercase;line-height:1.13;font-size:1.55rem;color:var(--gold-light);margin:12px 0}.archive-card p{margin:.4em 0;color:var(--muted)}.film-frame{aspect-ratio:16/9;min-height:250px;border:1px solid var(--line);background:linear-gradient(135deg,rgba(198,163,95,.11),transparent 45%),#171217;display:grid;place-items:center;padding:30px;text-align:center}.film-frame strong{font-family:Cinzel,serif;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-light)}.meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 28px;margin:28px 0}.meta div{border-top:1px solid rgba(198,163,95,.35);padding-top:8px}.meta span{display:block;font-family:"IBM Plex Mono",monospace;font-size:.62rem;color:var(--gold-light);letter-spacing:.12em;text-transform:uppercase}.chapters{margin:28px 0;padding:0;list-style:none;border-top:1px solid rgba(198,163,95,.35)}.chapters li{display:flex;gap:18px;padding:10px 0;border-bottom:1px solid rgba(198,163,95,.22)}.chapters time{font-family:"IBM Plex Mono",monospace;font-size:.72rem;color:var(--gold-light);min-width:52px}.note{color:var(--muted);font-size:1rem}.materials{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}.material{border:1px solid rgba(198,163,95,.36);padding:20px;min-height:145px;background:rgba(0,0,0,.12)}.material h3{font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-light);margin:0 0 12px}.material p{font-size:.98rem;color:var(--muted);margin:0}.ack{background:rgba(0,0,0,.16)}.ack p{max-width:760px;font-size:1.25rem}.forthcoming{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.future{border-top:1px solid var(--line);padding-top:17px}.future h3{font-family:Cinzel,serif;color:var(--gold-light);font-size:1.3rem;letter-spacing:.06em;text-transform:uppercase;margin:8px 0}.future p{color:var(--muted);margin:0}.closing{padding:92px 0;text-align:center}.closing h2{font-size:clamp(2rem,5vw,4.2rem)}footer{padding:28px 0 42px;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}.footerline{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.film{width:100%;display:block;border:1px solid var(--line);background:#000}.embed{position:relative;aspect-ratio:16/9;border:1px solid var(--line);background:#000}.embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.statement-copy p{margin:.6em 0}.sign{font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-light);margin-top:18px}.contact a{font-family:"IBM Plex Mono",monospace;font-size:.85rem;letter-spacing:.06em}@media(max-width:760px){body{font-size:18px}.wrap{width:min(100% - 28px,1120px)}.mast nav{display:none}.hero{padding:82px 0 60px;min-height:64vh}.statement-grid,.episode-grid{grid-template-columns:1fr;gap:28px}.statement{padding:50px 0}.dedication{padding:75px 0}.materials,.forthcoming{grid-template-columns:1fr}.meta{grid-template-columns:1fr;gap:12px}.video-placeholder{min-height:240px}}
+  </style>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to the conversation</a>
-  <header class="site-header">
-    <a class="wordmark" href="#top" aria-label="No Safe Ground home">NO SAFE GROUND</a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-    <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
-      <a href="#watch">Watch</a>
-      <a href="#why">Why</a>
-      <a href="#about">The show</a>
-      <a href="#episodes">Episodes</a>
-      <a href="#host">Host</a>
-      <a href="#contact">Contact</a>
-    </nav>
+  <header>
+    <div class="wrap mast">
+      <a class="wordmark" href="#top" aria-label="No Safe Ground home">No Safe Ground</a>
+      <nav aria-label="Primary navigation"><a href="#statement">Statement</a><a href="#archive-001">Archive 001</a><a href="#about">Forthcoming</a><a href="#acknowledgements">Acknowledgements</a><a href="#contact">Contact</a></nav>
+    </div>
   </header>
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="site-title">
+      <p class="eyebrow">A POG Productions Archive</p>
+      <div class="rule"></div>
+      <h1 id="site-title">No Safe<br>Ground</h1>
+      <p class="lead">A permanent audiovisual archive for testimony, political memory, and the record that remains.</p>
+      <p class="small">Not content for a cycle. Conversations kept intact: voices of outsiders, rebels, witnesses, and those who refuse to have their reality softened or erased.</p>
+      <div class="actions"><a class="button" href="#archive-001">Enter Archive 001 <span aria-hidden="true">↓</span></a><a class="button secondary" href="#statement">The opening statement</a></div>
+    </section>
 
-  <main id="main">
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="hero-inner">
-        <p class="eyebrow">A PÓG Productions podcast</p>
-        <h1 id="hero-title">No Safe<br><em>Ground.</em></h1>
-        <p class="hero-intro">Long-form conversations between Ireland and the Middle East — with the people who are making the record while the world looks away.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#watch">Watch episode 01 <span aria-hidden="true">↘</span></a>
-          <a class="button button-outline" href="#about">Enter the conversation</a>
+    <section class="statement" id="statement" aria-labelledby="statement-title">
+      <div class="wrap statement-grid">
+        <div class="statement-copy">
+          <p class="eyebrow">Permanent statement</p>
+          <h2 id="statement-title">Why this archive exists</h2>
+          <p>I’m from Derry. The first time I went to the Middle East, in December 2001, I ended up in Khiam jail in south Lebanon, the year after the prisoners got out. The wires were still there. Nobody had told me about any of it.</p>
+          <p>On that trip I told some Palestinians about a mural in Belfast. They gave me a plaque: One Case, One Struggle.</p>
+          <p>Charles Tegart, the policeman Britain sent to help put down the Palestinian revolt in the 1930s, was born in Derry too.</p>
+          <p>No Safe Ground is people putting what they lived through on the record, in their own words. I ask. They talk. We don’t rush them.</p>
+          <p class="sign">Pól Ó Géibheannaigh</p>
+          <p class="note">Pól’s direct-to-camera opening statement will take this place when the final master is ready. It remains the programme’s permanent centrepiece.</p>
         </div>
-        <p class="location-line">DERRY <span>•</span> CAIRO <span>•</span> BEIRUT <span>•</span> TEHRAN <span>•</span> PALESTINE</p>
-      </div>
-      <div class="hero-mark" aria-hidden="true"><span>NSG</span><i></i><i></i><i></i></div>
-    </section>
-
-    <section class="section-shell watch" id="watch" aria-labelledby="watch-title">
-      <div class="section-heading">
-        <p class="eyebrow">Start here</p>
-        <h2 id="watch-title">Episode <span>01</span></h2>
-      </div>
-      <div class="episode-feature">
-        <div class="episode-art" aria-label="No Safe Ground episode 01 artwork">
-          <div class="art-label">NO<br>SAFE<br><b>GROUND</b></div>
-          <div class="art-number">EP. 01 / 2026</div>
-        </div>
-        <div class="episode-copy">
-          <p class="episode-meta">FULL CONVERSATION <span>•</span> VIDEO</p>
-          <div class="vimeo-player">
-            <iframe src="https://drive.google.com/file/d/1swOKHsX6pIeIPUb0-k9bimGUqIJ-NxBh/preview" title="No Safe Ground — Episode 01" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-          </div>
-          <p class="video-caption">Episode 01 — watch in fullscreen or picture-in-picture</p>
-          <h3>In conversation with Tawfiq Al-Ghussein</h3>
-          <p>One uninterrupted conversation. No punditry, no manufactured balance — just a witness speaking to history, memory and the work of staying human.</p>
-          <div class="episode-actions">
-            <a class="button button-primary" href="https://drive.google.com/file/d/1swOKHsX6pIeIPUb0-k9bimGUqIJ-NxBh/view" target="_blank" rel="noopener">Watch full screen <span aria-hidden="true">↗</span></a>
-            <a class="button button-outline" href="https://www.amazon.co.uk/Administration-Palestine-Authority-Unresolved/dp/B0HCJQ3CR5" target="_blank" rel="noopener">Tawfiq’s book <span aria-hidden="true">↗</span></a>
-            <a class="button button-outline" href="https://tawfiqalghussein.substack.com" target="_blank" rel="noopener">His Substack <span aria-hidden="true">↗</span></a>
-          </div>
-          <div class="episode-details">
-            <p><strong>Watch with intent.</strong> The full conversation is the episode. Take your time with it.</p>
-          </div>
-        </div>
+        <video class="film" controls playsinline preload="metadata" poster="media/why-poster.jpg" aria-label="Photographs and video from Pól’s first trip to Lebanon, December 2001">
+          <source src="media/why-no-safe-ground.mp4" type="video/mp4">
+          Your browser does not support video playback.
+        </video>
       </div>
     </section>
 
-    <section class="section-shell why" id="why" aria-labelledby="why-title">
-      <div class="section-heading">
-        <p class="eyebrow">Where it started</p>
-        <h2 id="why-title">Why No Safe <em>Ground</em></h2>
-      </div>
-      <video class="why-film" controls playsinline preload="metadata" poster="media/why-poster.jpg" aria-label="Photographs and video from Pól’s first trip to Lebanon. No sound yet.">
-        <source src="media/why-no-safe-ground.mp4" type="video/mp4">
-        Your browser does not support video playback.
-      </video>
-      <div class="why-copy">
-        <p>I’m from Derry. The first time I went to the Middle East, I ended up in Khiam jail in south Lebanon, months after the prisoners got out. The wires were still there. Nobody had told me about any of it.</p>
-        <p>On that trip I told some Palestinians about a mural in Belfast. They gave me a plaque: One Case, One Struggle.</p>
-        <p>Charles Tegart, the policeman Britain sent to help put down the Palestinian revolt in the 1930s, was born in Derry too.</p>
-        <p>No Safe Ground is people putting what they lived through on the record, in their own words. I ask. They talk. We don’t rush them.</p>
-        <p class="why-sign">Pól Ó Géibheannaigh</p>
+    <section class="dedication" aria-labelledby="dedication-title">
+      <div class="wrap">
+        <p class="eyebrow" id="dedication-title">Dedication</p>
+        <blockquote>Dedicated to the cadre who are no longer with us—<br>and to those who remain:<br><em>still on no safe ground.</em></blockquote>
       </div>
     </section>
 
-    <section class="section-shell statement" id="about" aria-labelledby="about-title">
-      <p class="eyebrow">The show</p>
-      <h2 id="about-title">A conversation, not a spectacle.<br><em>A record, not a performance.</em></h2>
-      <div class="statement-grid">
-        <p><strong>No Safe Ground</strong> brings Ireland into conversation with the Middle East: places shaped by occupation, partition and resistance; peoples who protected their dignity through it all.</p>
-        <p>Each episode makes room for journalists, scholars, artists and witnesses to speak at length — beyond the narrow terms of the daily news cycle.</p>
-      </div>
-    </section>
-
-    <section class="section-shell episodes" id="episodes" aria-labelledby="episodes-title">
-      <div class="section-heading">
-        <p class="eyebrow">The archive begins</p>
-        <h2 id="episodes-title">Episodes</h2>
-      </div>
-      <div class="episode-list">
-        <article class="episode-card">
-          <span class="card-number">01</span>
+    <section id="archive-001" aria-labelledby="archive-title">
+      <div class="wrap">
+        <p class="eyebrow">Archive 001</p>
+        <h2 id="archive-title">Tawfiq Al-Ghussein</h2>
+        <div class="episode-grid">
+          <aside class="archive-card">
+            <p class="eyebrow">Episode record</p>
+            <h3>Empire, Exile &amp; the Administration of Palestine</h3>
+            <p>Long-form filmed conversation / primary testimony.</p>
+            <div class="meta">
+              <div><span>Location</span>Chelsea, London</div>
+              <div><span>Status</span>Published</div>
+              <div><span>Format</span>Filmed conversation</div>
+              <div><span>Collection</span>No Safe Ground</div>
+            </div>
+            <p class="note">Stills, transcript and contextual archive materials will be added as each public element is cleared and ready.</p>
+            <div class="actions">
+              <a class="button" href="https://www.amazon.co.uk/Administration-Palestine-Authority-Unresolved/dp/B0HCJQ3CR5" target="_blank" rel="noopener">Tawfiq’s book <span aria-hidden="true">↗</span></a>
+              <a class="button secondary" href="https://tawfiqalghussein.substack.com" target="_blank" rel="noopener">His Substack <span aria-hidden="true">↗</span></a>
+            </div>
+          </aside>
           <div>
-            <p class="episode-meta">AVAILABLE NOW <span>•</span> VIDEO</p>
-            <h3>Tawfiq Al-Ghussein</h3>
-            <p>The first long conversation in the No Safe Ground series.</p>
+            <div class="embed"><iframe src="https://drive.google.com/file/d/1swOKHsX6pIeIPUb0-k9bimGUqIJ-NxBh/preview" title="No Safe Ground — Archive 001: Tawfiq Al-Ghussein" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
+            <p class="note"><a href="https://drive.google.com/file/d/1swOKHsX6pIeIPUb0-k9bimGUqIJ-NxBh/view" target="_blank" rel="noopener">Watch full screen ↗</a></p>
+            <p>A conversation on Palestine, exile, political memory, administration, and the responsibility to preserve lived testimony without mediation.</p>
+            <ol class="chapters" aria-label="Indicative chapter structure">
+              <li><time>00:00</time><span>Opening: testimony and the purpose of the record</span></li>
+              <li><time>—</time><span>Political formation, family history, and memory</span></li>
+              <li><time>—</time><span>Palestine, administration, authority, and exile</span></li>
+              <li><time>—</time><span>What must be preserved</span></li>
+            </ol>
           </div>
-          <a href="#watch" aria-label="Watch episode 01">↗</a>
-        </article>
-        <article class="episode-card">
-          <span class="card-number">02</span>
-          <div>
-            <p class="episode-meta">IN PRODUCTION</p>
-            <h3>The next conversation</h3>
-            <p>Announced here first. Stay close.</p>
-          </div>
-          <span class="card-status" aria-label="Coming soon">—</span>
-        </article>
+        </div>
+        <div class="materials" aria-label="Archive materials">
+          <article class="material"><h3>Transcript</h3><p>Full searchable transcript to be added alongside the published film.</p></article>
+          <article class="material"><h3>Archive materials</h3><p>Selected photographs, documents, production notes and context, where appropriate for public release.</p></article>
+          <article class="material"><h3>Programme notes</h3><p>Episode context and verified record details will accompany the completed master.</p></article>
+        </div>
       </div>
     </section>
 
-    <section class="section-shell host" id="host" aria-labelledby="host-title">
-      <div class="host-photo" aria-hidden="true"><span>PÓG</span></div>
-      <div>
-        <p class="eyebrow">Your host</p>
-        <h2 id="host-title">Pól Ó Géibheannaigh</h2>
-        <p>Journalist, film producer and artist. Born in Derry; reporting from Cairo, Beirut and Tehran. His work has appeared with Al Jazeera, BBC Radio Ulster, France 24 and Press TV.</p>
-        <p class="muted">MA Near &amp; Middle Eastern Studies, SOAS. Based in London.</p>
+    <section class="ack" id="acknowledgements" aria-labelledby="ack-title">
+      <div class="wrap">
+        <p class="eyebrow">Acknowledgements</p>
+        <h2 id="ack-title">With thanks</h2>
+        <p>With thanks to <a href="https://soas.academia.edu/HagaivanderHorst" target="_blank" rel="noopener noreferrer">Dr Hagai van der Horst</a> for research support.</p>
+        <p>With thanks to <a href="https://soma-ent.com/about-soma" target="_blank" rel="noopener noreferrer">Arun Kumar / Soma Entertainment</a> for their support and assistance.</p>
       </div>
     </section>
 
-    <section class="section-shell contact" id="contact" aria-labelledby="contact-title">
-      <p class="eyebrow">Guests · press · platforms</p>
-      <h2 id="contact-title">Bring a real question.</h2>
-      <p>For conversations, collaborations and press enquiries.</p>
-      <a class="contact-link" href="mailto:ogeibheannaigh@me.com">ogeibheannaigh@me.com</a>
+    <section id="about" aria-labelledby="future-title">
+      <div class="wrap">
+        <p class="eyebrow">The archive continues</p>
+        <h2 id="future-title">Forthcoming records</h2>
+        <div class="forthcoming">
+          <article class="future"><p class="eyebrow">Archive 002</p><h3>South Africa</h3><p>Dr Ismail Lagardien: liberation politics, memory, and global realities.</p></article>
+          <article class="future"><p class="eyebrow">Archive 003</p><h3>Ireland &amp; Partition</h3><p>Testimony, political inheritance, resistance, and the unfinished record.</p></article>
+        </div>
+      </div>
     </section>
+
+    <section class="closing" aria-label="No Safe Ground sign-off"><div class="wrap"><p class="eyebrow">No Safe Ground</p><h2>Subscribe. Share. Return.</h2><p class="note">A POG Productions archive.</p></div></section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title"><div class="wrap"><p class="eyebrow">Guests · press · platforms</p><h2 id="contact-title">Bring a real question</h2><p>For conversations, collaborations and press enquiries: <a href="mailto:ogeibheannaigh@me.com">ogeibheannaigh@me.com</a></p></div></section>
   </main>
-
-  <footer class="site-footer">
-    <span>© 2026 No Safe Ground · PÓG Productions</span>
-    <a href="#top">Back to top ↑</a>
-  </footer>
-
-  <script>
-    const toggle = document.querySelector('.menu-toggle');
-    const nav = document.querySelector('.site-nav');
-    toggle.addEventListener('click', () => {
-      const open = nav.classList.toggle('is-open');
-      toggle.setAttribute('aria-expanded', open);
-      toggle.textContent = open ? 'Close' : 'Menu';
-    });
-    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-      nav.classList.remove('is-open');
-      toggle.setAttribute('aria-expanded', 'false');
-      toggle.textContent = 'Menu';
-    }));
-  </script>
+  <footer><div class="wrap footerline"><span>© 2026 No Safe Ground / POG Productions</span><span>Testimony preserved intact.</span></div></footer>
 </body>
 </html>
